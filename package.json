@@ -1,0 +1,14 @@
+{
+  "name": "ipoverdict",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IPOVerdict - IPO tracking, analysis, and apply/avoid verdict platform",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
